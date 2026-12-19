@@ -1,0 +1,192 @@
+@import "tailwindcss";
+
+@theme {
+  --color-pure-white: #FFFFFF;
+  --color-on-pure-white: #22252B;
+  --color-soft-off-white: #F8F8F6;
+  --color-on-soft-off-white: #22252B;
+  --color-charcoal: #22252B;
+  --color-on-charcoal: #FFFFFF;
+  --color-muted-blue: #536B91;
+  --color-on-muted-blue: #FFFFFF;
+  --color-light-blue: #EAF0F7;
+  --color-on-light-blue: #22252B;
+  --color-supporting-border: #E7E7E4;
+  --color-primary: #536B91;
+  --color-on-primary: #FFFFFF;
+  --color-secondary: #EAF0F7;
+  --color-on-secondary: #22252B;
+  --color-surface: #FFFFFF;
+  --color-on-surface: #22252B;
+  --color-surface-container-low: #F8F8F6;
+  --color-on-surface-container-low: #22252B;
+  --color-surface-charcoal: #22252B;
+  --color-on-surface-charcoal: #FFFFFF;
+  --color-on-surface-muted: #545863;
+  --color-on-charcoal-muted: #D4D7DF;
+  --color-outline: #E7E7E4;
+  --color-outline-strong: #22252B;
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+
+  --font-display: "Sora", sans-serif;
+  --font-headline: "Sora", sans-serif;
+  --font-title: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-label: "Manrope", sans-serif;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section-md: 64px;
+  --spacing-section-lg: 96px;
+  --spacing-page-margin: 24px;
+
+  --ease-state-change: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-image-hover: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-editorial-reveal: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@utility text-display-lg {
+  font-size: 72px;
+  line-height: 74px;
+  letter-spacing: -2.2px;
+  font-weight: 800;
+}
+@utility text-display-lg-mobile {
+  font-size: 32px;
+  line-height: 36px;
+  letter-spacing: -0.8px;
+  font-weight: 800;
+}
+@utility text-display-md {
+  font-size: 52px;
+  line-height: 56px;
+  letter-spacing: -1.5px;
+  font-weight: 800;
+}
+@utility text-display-md-mobile {
+  font-size: 30px;
+  line-height: 34px;
+  letter-spacing: -0.6px;
+  font-weight: 800;
+}
+@utility text-headline-lg {
+  font-size: 40px;
+  line-height: 46px;
+  letter-spacing: -1px;
+  font-weight: 700;
+}
+@utility text-headline-lg-mobile {
+  font-size: 28px;
+  line-height: 32px;
+  letter-spacing: -0.5px;
+  font-weight: 700;
+}
+@utility text-headline-md {
+  font-size: 30px;
+  line-height: 36px;
+  letter-spacing: -0.5px;
+  font-weight: 700;
+}
+@utility text-headline-sm {
+  font-size: 22px;
+  line-height: 28px;
+  letter-spacing: -0.25px;
+  font-weight: 600;
+}
+@utility text-title-lg {
+  font-size: 20px;
+  line-height: 26px;
+  letter-spacing: -0.2px;
+  font-weight: 600;
+}
+@utility text-title-md {
+  font-size: 17px;
+  line-height: 24px;
+  letter-spacing: -0.1px;
+  font-weight: 600;
+}
+@utility text-body-lg {
+  font-size: 18px;
+  line-height: 29px;
+  letter-spacing: 0px;
+  font-weight: 400;
+}
+@utility text-body-md {
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0px;
+  font-weight: 400;
+}
+@utility text-body-sm {
+  font-size: 14px;
+  line-height: 22px;
+  letter-spacing: 0.1px;
+  font-weight: 400;
+}
+@utility text-label-lg {
+  font-size: 13px;
+  line-height: 18px;
+  letter-spacing: 1.4px;
+  font-weight: 700;
+}
+@utility text-label-md {
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 1.6px;
+  font-weight: 600;
+}
+@utility text-label-sm {
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 1.4px;
+  font-weight: 600;
+}
+
+section[id],
+article[id] {
+  scroll-margin-top: 5rem;
+}
+
+.nav-link {
+  position: relative;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 1.5px;
+  background-color: #536B91;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nav-link:hover::after,
+.nav-link:focus-visible::after,
+.nav-link.is-active::after {
+  transform: scaleX(1);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .reveal-up {
+    animation: revealUp 750ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  @keyframes revealUp {
+    from {
+      opacity: 0;
+      transform: translateY(16px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}

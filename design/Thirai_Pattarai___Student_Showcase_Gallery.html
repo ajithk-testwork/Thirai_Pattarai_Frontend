@@ -1,0 +1,384 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Showcase Gallery — Thirai Pattarai</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="011310cb73266435===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'pure-white': '#FFFFFF',
+        'on-pure-white': '#22252B',
+        'soft-off-white': '#F8F8F6',
+        'on-soft-off-white': '#22252B',
+        'charcoal': '#22252B',
+        'on-charcoal': '#FFFFFF',
+        'muted-blue': '#536B91',
+        'on-muted-blue': '#FFFFFF',
+        'light-blue': '#EAF0F7',
+        'on-light-blue': '#22252B',
+        'supporting-border': '#E7E7E4',
+        'primary': '#536B91',
+        'on-primary': '#FFFFFF',
+        'secondary': '#EAF0F7',
+        'on-secondary': '#22252B',
+        'surface': '#FFFFFF',
+        'on-surface': '#22252B',
+        'surface-container-low': '#F8F8F6',
+        'on-surface-container-low': '#22252B',
+        'surface-charcoal': '#22252B',
+        'on-surface-charcoal': '#FFFFFF',
+        'on-surface-muted': '#545863',
+        'on-charcoal-muted': '#D4D7DF',
+        'outline': '#E7E7E4',
+        'outline-strong': '#22252B',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '0px',
+        'md': '2px',
+        'lg': '4px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-md': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Sora"', 'sans-serif'],
+        'headline': ['"Sora"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['72px', { lineHeight: '74px', letterSpacing: '-2.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.8px', fontWeight: '800' }],
+        'display-md': ['52px', { lineHeight: '56px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'display-md-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-1.0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['17px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '29px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.4px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1.6px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '1.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '240ms',
+        'image-hover': '600ms',
+        'editorial-reveal': '750ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-hover': '0ms',
+        'editorial-reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'image-hover': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'editorial-reveal': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&amp;family=Space+Grotesk:wght@600;700&amp;family=Inter:wght@400;500;600&amp;family=Manrope:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    .nav-link {
+      position: relative;
+    }
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 100%;
+      height: 1.5px;
+      background-color: #536B91;
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .nav-link:hover::after,
+    .nav-link:focus-visible::after,
+    .nav-link.is-active::after {
+      transform: scaleX(1);
+    }
+  </style>
+</head>
+<body class="bg-pure-white text-charcoal font-body antialiased overflow-x-hidden">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- SHARED MINIMAL WHITE NAVBAR -->
+    <header id="site-navbar" class="fixed top-0 inset-x-0 z-50 bg-pure-white/95 backdrop-blur-md border-b border-supporting-border">
+      <div class="max-w-[1360px] mx-auto px-gutter-lg md:px-gutter-xl h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="../thirai-pattarai-home/ThiraiPattaraiHome.html#hero" class="inline-flex items-center shrink-0 py-1" aria-label="Thirai Pattarai Home">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrARLNamkyJRKnf54YkJj9F8iEDaKXsNUlTbAZTtncZkpCKhRraL5U0tsbJiv3D1kNAz36f6g2l4ba82xV0-KTbal6O4mSBjQak3QAMM1taJ4fgmczfUgiiq7ayW9nUs9F2hu-UtF05rej8sFKxckPsHsnzy8wGvN3g8MxYZqZZhTJJ3tHZIh4IvTak_iitQP7jJAcCDQteYv8BP8ILTHHhVVs3_TTwyOraspLSwbmsLFZ3pIBF5l9emxjs" alt="Thirai Pattarai — Karkka Kasadara" class="h-10 md:h-11 w-auto object-contain" data-stitch-original-src="b506811914c47cf6===../../uploads/logo1-e0bfac.png">
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-gutter-xl" aria-label="Primary Navigation">
+          <a href="../thirai-pattarai-home/ThiraiPattaraiHome.html#hero" class="nav-link font-label text-label-md uppercase text-charcoal hover:text-muted-blue transition-colors"><span data-design-text-token="label-md">Home</span></a>
+          <a href="../thirai-pattarai-home/ThiraiPattaraiHome.html#about" class="nav-link font-label text-label-md uppercase text-charcoal hover:text-muted-blue transition-colors"><span data-design-text-token="label-md">About</span></a>
+          <a href="../training-programs/TrainingPrograms.html" class="nav-link font-label text-label-md uppercase text-charcoal hover:text-muted-blue transition-colors"><span data-design-text-token="label-md">Programs</span></a>
+          <a href="../thirai-pattarai-home/ThiraiPattaraiHome.html#mentors" class="nav-link font-label text-label-md uppercase text-charcoal hover:text-muted-blue transition-colors"><span data-design-text-token="label-md">Mentors</span></a>
+          <a href="#gallery-grid" class="nav-link is-active font-label text-label-md uppercase text-muted-blue transition-colors" aria-current="page"><span data-design-text-token="label-md">Gallery</span></a>
+          <a href="../thirai-pattarai-home/ThiraiPattaraiHome.html#contact" class="nav-link font-label text-label-md uppercase text-charcoal hover:text-muted-blue transition-colors"><span data-design-text-token="label-md">Contact</span></a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <a href="../thirai-pattarai-home/ThiraiPattaraiHome.html#contact" class="hidden sm:inline-flex items-center justify-center px-gutter-lg py-3 bg-muted-blue text-pure-white rounded-sm uppercase font-label text-label-md hover:bg-charcoal transition-colors">Join the Academy</a>
+          <button id="mobile-menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu-drawer" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full border border-supporting-border text-charcoal">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu-drawer" hidden class="lg:hidden bg-pure-white border-t border-supporting-border px-gutter-lg py-gutter-xl">
+        <nav class="flex flex-col gap-gutter-lg" aria-label="Mobile Navigation">
+          <a href="../thirai-pattarai-home/ThiraiPattaraiHome.html#hero" class="mobile-nav-link font-title text-headline-sm text-charcoal">Home</a>
+          <a href="../thirai-pattarai-home/ThiraiPattaraiHome.html#about" class="mobile-nav-link font-title text-headline-sm text-charcoal">About</a>
+          <a href="../training-programs/TrainingPrograms.html" class="mobile-nav-link font-title text-headline-sm text-charcoal">Programs</a>
+          <a href="../thirai-pattarai-home/ThiraiPattaraiHome.html#mentors" class="mobile-nav-link font-title text-headline-sm text-charcoal">Mentors</a>
+          <a href="#gallery-grid" class="mobile-nav-link font-title text-headline-sm text-muted-blue">Gallery</a>
+          <a href="../thirai-pattarai-home/ThiraiPattaraiHome.html#contact" class="mobile-nav-link font-title text-headline-sm text-charcoal">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 pt-20">
+
+      <!-- PURE WHITE GALLERY HEADER -->
+      <section class="bg-pure-white border-b border-supporting-border py-section-md">
+        <div class="max-w-[1360px] mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-lg">
+          <div class="flex items-center gap-gutter-sm">
+            <a href="../thirai-pattarai-home/ThiraiPattaraiHome.html" class="font-label text-label-md uppercase text-on-surface-muted hover:text-muted-blue">Academy</a>
+            <span class="text-charcoal" aria-hidden="true">/</span>
+            <span class="font-label text-label-md uppercase text-muted-blue">Student Gallery</span>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-end">
+            <div class="lg:col-span-8">
+              <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-charcoal uppercase text-balance">
+                Moments Behind The <span class="text-muted-blue">Performance</span>.
+              </h1>
+            </div>
+            <div class="lg:col-span-4">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+                Authentic moments from live stage productions, camera scene labs, physical theatre exercises, and backstage preparation.
+              </p>
+            </div>
+          </div>
+
+          <div class="pt-gutter-md flex flex-wrap items-center gap-gutter-sm border-t border-supporting-border">
+            <button type="button" data-filter="all" class="gallery-filter-btn px-gutter-lg py-gutter-sm rounded-sm font-label text-label-md uppercase bg-muted-blue text-pure-white">All Frames</button>
+            <button type="button" data-filter="theatre" class="gallery-filter-btn px-gutter-lg py-gutter-sm rounded-sm font-label text-label-md uppercase border border-supporting-border text-charcoal hover:border-muted-blue hover:text-muted-blue">Theatre</button>
+            <button type="button" data-filter="camera" class="gallery-filter-btn px-gutter-lg py-gutter-sm rounded-sm font-label text-label-md uppercase border border-supporting-border text-charcoal hover:border-muted-blue hover:text-muted-blue">Camera</button>
+            <button type="button" data-filter="exercises" class="gallery-filter-btn px-gutter-lg py-gutter-sm rounded-sm font-label text-label-md uppercase border border-supporting-border text-charcoal hover:border-muted-blue hover:text-muted-blue">Exercises</button>
+            <button type="button" data-filter="backstage" class="gallery-filter-btn px-gutter-lg py-gutter-sm rounded-sm font-label text-label-md uppercase border border-supporting-border text-charcoal hover:border-muted-blue hover:text-muted-blue">Backstage</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- PURE WHITE ASYMMETRICAL MASONRY GALLERY -->
+      <section id="gallery-grid" class="bg-pure-white py-section-md lg:py-section-lg border-b border-supporting-border">
+        <div class="max-w-[1360px] mx-auto px-gutter-lg md:px-gutter-xl grid grid-cols-1 md:grid-cols-12 gap-gutter-md">
+
+          <figure data-category="theatre" class="gallery-item group md:col-span-5 flex flex-col gap-gutter-xs">
+            <div class="overflow-hidden rounded-sm border border-supporting-border bg-soft-off-white">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBjFkoKNbItS8xppSzE6JO98BRnJ5CZ1Yahc0jXtLMfTO28g3m8aJgf9mOJZ-JhuXRFO-q51y45dJdytCP0RmPHg0t7o8ubBNP-MUMBhQxF-fd2Fr9__OfCoTGmNDmCJtQW4R85nEvyS3krH2_NuoDtyq_cCT7MXSYJ1dHAKizpPvIyAaGvj5D2M4uA5D-gZz3r_pPoNP7LCjpnwqNPOu_LVKFFdro7a7UqY0eQnGN0iRJp-c6tIK4M" alt="South Indian classical stage showcase" decoding="async" class="w-full h-80 md:h-[420px] object-cover object-top group-hover:scale-[1.03] transition-transform duration-image-hover ease-image-hover" data-stitch-original-src="56401a0e71494724===../../images/tn-hero-stage.webp">
+            </div>
+            <figcaption class="flex items-center justify-between pt-1">
+              <span class="font-title text-title-md text-charcoal">Annual Stage Showcase</span>
+              <span class="font-label text-label-sm uppercase text-muted-blue">Theatre</span>
+            </figcaption>
+          </figure>
+
+          <figure data-category="theatre" class="gallery-item group md:col-span-4 flex flex-col gap-gutter-xs">
+            <div class="overflow-hidden rounded-sm border border-supporting-border bg-soft-off-white">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBMN7cEKkg6FrlleLklcRfpTcoZSnPbNX0uROhqoLH7v71RWA14Zft6S1pkfWzbBtFbf-wwml7OAFToWf-TkbkODWKDn2AEFcK4q9b4rsxTSILo9CLjpLyk1t7LDR8UCe0JtrD6bi77rLD1lm9gX8fX01fG61LOQD8ejGmToAu0oJ4QMIc93x16vKR9UZtJ2BrlAy8rk2iEfUZFSNS1PLE_OReIwAYCGNJPGAYDgqqjX-UK00_MmGN3P3mGibFD" alt="Indian actress in dramatic stage lighting" decoding="async" class="w-full h-80 md:h-[420px] object-cover object-top group-hover:scale-[1.03] transition-transform duration-image-hover ease-image-hover" data-stitch-original-src="3fd923e1d12f9486===../../images/tn-gallery-lighting.webp">
+            </div>
+            <figcaption class="flex items-center justify-between pt-1">
+              <span class="font-title text-title-md text-charcoal">Stage Monologue Lighting</span>
+              <span class="font-label text-label-sm uppercase text-muted-blue">Theatre</span>
+            </figcaption>
+          </figure>
+
+          <figure data-category="backstage" class="gallery-item group md:col-span-3 flex flex-col gap-gutter-xs">
+            <div class="overflow-hidden rounded-sm border border-supporting-border bg-soft-off-white">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDzTyJE6KTQeoHUe21Nf8OR8QevVe5Jt9OfyaPtWvPBq6NILP2XsegDCqMQtfYAh-IhynWgf2NFe7w_I6HYH1ulY1Zx4IJxYtofXqDro4gPuDSTbQS5x8WLz6ba50uulU_VWgHI6fegI4eSVeZqZ_vCBniOQba5Gb6u395yPlySzbpNMt_U7mYdcmXgUnwxiVkjrDPu2PCfk-Qv_0A4npfXcQXGYTn5tFzxmLGAEUtZFWTySx7s-Ynte5afAZ35Ww" alt="Young Indian actor in studio lighting" decoding="async" class="w-full h-80 md:h-[420px] object-cover object-top group-hover:scale-[1.03] transition-transform duration-image-hover ease-image-hover" data-stitch-original-src="dd54352b6a35791c===../../images/tn-gallery-backstage.webp">
+            </div>
+            <figcaption class="flex items-center justify-between pt-1">
+              <span class="font-title text-title-md text-charcoal">Backstage Focus</span>
+              <span class="font-label text-label-sm uppercase text-muted-blue">Backstage</span>
+            </figcaption>
+          </figure>
+
+          <figure data-category="camera" class="gallery-item group md:col-span-7 flex flex-col gap-gutter-xs pt-gutter-md">
+            <div class="overflow-hidden rounded-sm border border-supporting-border bg-soft-off-white">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDnKQxwNC0KgWzLPRuC0qXAuCWpSEIxg9154R5IMtMM5RBvuNpyW0leI1ifiYIWD4-4-FHuxNRRsQJrfjJtHl-W5KnlAZSVpXqE7XUE7C7urXE2VMkCif_uZ6k3ok2_0NMfn6ebg53cdAmos_vN58dc3_SRXtSseHCRX_TbT6daCpxP0aMrr60V04VDFTZp9hrdBtbXqju7hSbAEPS1Zj3b8hw236XUyxbA55gTbirE9VUxuHs6llTXJXo02rDU" alt="Indian filmmaker operating camera for screen test" decoding="async" class="w-full h-72 md:h-80 object-cover group-hover:scale-[1.03] transition-transform duration-image-hover ease-image-hover" data-stitch-original-src="fbf2c6ac09ba92dc===../../images/tn-gallery-audition.webp">
+            </div>
+            <figcaption class="flex items-center justify-between pt-1">
+              <span class="font-title text-title-md text-charcoal">Cinema Screen Test</span>
+              <span class="font-label text-label-sm uppercase text-muted-blue">Camera Acting</span>
+            </figcaption>
+          </figure>
+
+          <figure data-category="exercises" class="gallery-item group md:col-span-5 flex flex-col gap-gutter-xs pt-gutter-md">
+            <div class="overflow-hidden rounded-sm border border-supporting-border bg-soft-off-white">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCg7Dben3HL-PZD71fCGR5aw_KkcV43KVezcA6t7wMfv__ItwZ0E2IeWJqG7c77wQr7eaRlKo7muKM2Rf4S2MByPPZWc3xw1f-KVCgXoHPlgNUQRyKJXTWM-Zj_nJtVH_4EOuLWAMS2UcGy4oEf8WFjur_aB3qvatRAzdaQ6tf3zfcLVbDu1PTK8PvO7UajcNDidVtpULRuy6sx4_Q6ZKLwtbwhaHCLzegYqaXVGEPk8tRRcLM2bTwcy4SK738" alt="Indian acting expression workshop" decoding="async" class="w-full h-72 md:h-80 object-cover group-hover:scale-[1.03] transition-transform duration-image-hover ease-image-hover" data-stitch-original-src="c7bcb26e8c81df02===../../images/tn-about-rehearsal.webp">
+            </div>
+            <figcaption class="flex items-center justify-between pt-1">
+              <span class="font-title text-title-md text-charcoal">Expression Workshop</span>
+              <span class="font-label text-label-sm uppercase text-muted-blue">Exercises</span>
+            </figcaption>
+          </figure>
+
+          <figure data-category="backstage" class="gallery-item group md:col-span-4 flex flex-col gap-gutter-xs pt-gutter-md">
+            <div class="overflow-hidden rounded-sm border border-supporting-border bg-soft-off-white">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAsh8BLR46q853HfdHM9oIOJl1rQ8JiAytU5If09hwcHbvYxoMBGkg8xYB8qcLDxQ0rVqQTak7XCYAgPg4ZND51cKl4nM0q_GxEnZnyEH5iMLZf6keC8kWvfPYX0KtDxyi9rOmJ5rc8BoSZzN5qPMGhbwN3JTMKTtC4-fAz355UrbMhPPTpPFa5g9gylYBXN5UUqUP6rPmYTVa57QwCTQ_JicPqSCW_5zwkZCeCUJ5wEBc-NCO3dBwK1j1e" alt="Indian actor character study in black and white" decoding="async" class="w-full h-64 object-cover object-top group-hover:scale-[1.03] transition-transform duration-image-hover ease-image-hover" data-stitch-original-src="3fba7bdd5660e612===../../images/tn-gallery-study.webp">
+            </div>
+            <figcaption class="flex items-center justify-between pt-1">
+              <span class="font-title text-title-md text-charcoal">Character Subtext Study</span>
+              <span class="font-label text-label-sm uppercase text-muted-blue">Backstage</span>
+            </figcaption>
+          </figure>
+
+          <figure data-category="exercises" class="gallery-item group md:col-span-4 flex flex-col gap-gutter-xs pt-gutter-md">
+            <div class="overflow-hidden rounded-sm border border-supporting-border bg-soft-off-white">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDCRdzcph3cgBf4xFGYCmpFkLUl6t3auskKsBqNagv7vrjcoUwkkpBCrvkWFGERs7suAtsHI9JyBiSFe6NdmwPbHRNb05O4-SbgpKTSuNs5HWMMMjFlFbx_QWRxz5RIyC6l6-NWX5Z0DOJT_dXjLQDHnK1kjnszJJsQyDVbKQlxSs-h1u4Q-ed7ZGJwFZshLzH3_vg90ijvPIWFURoChp2ea-XWvJ1ODcMfc-1XhtmU-5dWNa_HUe_JFtuoVB5T" alt="South Asian performer in physical movement" decoding="async" class="w-full h-64 object-cover object-top group-hover:scale-[1.03] transition-transform duration-image-hover ease-image-hover" data-stitch-original-src="02d42e6662ce38cb===../../images/tn-gallery-ensemble.webp">
+            </div>
+            <figcaption class="flex items-center justify-between pt-1">
+              <span class="font-title text-title-md text-charcoal">Physical Movement</span>
+              <span class="font-label text-label-sm uppercase text-muted-blue">Exercises</span>
+            </figcaption>
+          </figure>
+
+          <figure data-category="camera" class="gallery-item group md:col-span-4 flex flex-col gap-gutter-xs pt-gutter-md">
+            <div class="overflow-hidden rounded-sm border border-supporting-border bg-soft-off-white">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA1M9gv1D6V4r0m13gFxrY1IJYjAhmHPI7t0V34b-T7e8ZbPkYahFT4JkW0MXulct2_9PbtwuYRa9uRW6lEoR0qa2ZbbNYFE5ZuQINlE8pi-GGQIjV0koL6f1ogBWeKfWkxE8knMH3bEiLA7BqVOsmUIUeCQmsC2cAng5WHB3LqzdCPPFA7Vo_f3jDqKskM3sB-PItj9Dv5_PGzuv2TinElriiDDyYtxBTRCUfMWUwq4wkaJ5lzEAPY" alt="Indian filmmaker on camera set" decoding="async" class="w-full h-64 object-cover group-hover:scale-[1.03] transition-transform duration-image-hover ease-image-hover" data-stitch-original-src="1e2d383c6c0066de===../../images/tn-prog-camera.webp">
+            </div>
+            <figcaption class="flex items-center justify-between pt-1">
+              <span class="font-title text-title-md text-charcoal">Camera Production Take</span>
+              <span class="font-label text-label-sm uppercase text-muted-blue">Camera Lab</span>
+            </figcaption>
+          </figure>
+
+        </div>
+      </section>
+
+      <!-- PURE WHITE ADMISSIONS CTA STRIP -->
+      <section class="bg-pure-white py-section-md">
+        <div class="max-w-[1360px] mx-auto px-gutter-lg md:px-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md uppercase text-muted-blue">Auditions Open</span>
+            <h2 data-design-text-token="headline-lg" class="font-display text-headline-lg-mobile md:text-headline-lg text-charcoal uppercase">Your Story Starts Here.</h2>
+          </div>
+          <a href="../thirai-pattarai-home/ThiraiPattaraiHome.html#contact" class="px-gutter-xl py-gutter-md bg-muted-blue text-pure-white rounded-sm font-label text-label-lg uppercase hover:bg-charcoal transition-colors">Apply for Admission</a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- SHARED CHARCOAL FOOTER -->
+    <footer class="bg-charcoal text-pure-white py-gutter-xl">
+      <div class="max-w-[1360px] mx-auto px-gutter-lg md:px-gutter-xl grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-start">
+        <div class="md:col-span-4 flex flex-col gap-gutter-md">
+          <a href="../thirai-pattarai-home/ThiraiPattaraiHome.html#hero" class="inline-flex items-center bg-pure-white px-3 py-1.5 rounded-sm w-fit" aria-label="Thirai Pattarai">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrARLNamkyJRKnf54YkJj9F8iEDaKXsNUlTbAZTtncZkpCKhRraL5U0tsbJiv3D1kNAz36f6g2l4ba82xV0-KTbal6O4mSBjQak3QAMM1taJ4fgmczfUgiiq7ayW9nUs9F2hu-UtF05rej8sFKxckPsHsnzy8wGvN3g8MxYZqZZhTJJ3tHZIh4IvTak_iitQP7jJAcCDQteYv8BP8ILTHHhVVs3_TTwyOraspLSwbmsLFZ3pIBF5l9emxjs" alt="Thirai Pattarai — Karkka Kasadara" class="h-10 w-auto object-contain" data-stitch-original-src="b506811914c47cf6===../../uploads/logo1-e0bfac.png">
+          </a>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-charcoal-muted max-w-xs">
+            Contemporary Theatre &amp; Cinema Acting Academy — Karkka Kasadara.
+          </p>
+        </div>
+        <div class="md:col-span-4 flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-blue mb-gutter-xs">Studio Contact</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-pure-white">[+91 98XXX XXXXX — Phone Placeholder]</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-charcoal-muted">[admissions@thiraipattarai.example — Email Placeholder]</span>
+        </div>
+        <div class="md:col-span-4 flex flex-col gap-gutter-md md:items-end">
+          <div class="flex flex-wrap gap-gutter-lg">
+            <a href="../thirai-pattarai-home/ThiraiPattaraiHome.html#about" class="font-label text-label-md uppercase text-pure-white hover:text-light-blue">About</a>
+            <a href="../training-programs/TrainingPrograms.html" class="font-label text-label-md uppercase text-pure-white hover:text-light-blue">Programs</a>
+            <a href="../thirai-pattarai-home/ThiraiPattaraiHome.html#mentors" class="font-label text-label-md uppercase text-pure-white hover:text-light-blue">Mentors</a>
+            <a href="#gallery-grid" class="font-label text-label-md uppercase text-light-blue">Gallery</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var mobileToggle = document.getElementById('mobile-menu-toggle');
+      var mobileDrawer = document.getElementById('mobile-menu-drawer');
+      if (mobileToggle && mobileDrawer) {
+        mobileToggle.addEventListener('click', function () {
+          var isHidden = mobileDrawer.hasAttribute('hidden');
+          if (isHidden) {
+            mobileDrawer.removeAttribute('hidden');
+            mobileToggle.setAttribute('aria-expanded', 'true');
+          } else {
+            mobileDrawer.setAttribute('hidden', '');
+            mobileToggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+      var btns = document.querySelectorAll('.gallery-filter-btn');
+      var items = document.querySelectorAll('.gallery-item');
+      btns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var f = btn.getAttribute('data-filter');
+          btns.forEach(function (b) {
+            if (b === btn) {
+              b.classList.add('bg-muted-blue', 'text-pure-white');
+              b.classList.remove('border', 'border-supporting-border', 'text-charcoal');
+            } else {
+              b.classList.remove('bg-muted-blue', 'text-pure-white');
+              b.classList.add('border', 'border-supporting-border', 'text-charcoal');
+            }
+          });
+          items.forEach(function (it) {
+            if (f === 'all' || it.getAttribute('data-category') === f) it.removeAttribute('hidden');
+            else it.setAttribute('hidden', '');
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
